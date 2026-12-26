@@ -1,3 +1,48 @@
+..
+   SECOURSES:START
+
+gallery-dl: Download Image Galleries From the Command Line
+============================================================
+
+**A cross-platform command line program by mikf that saves whole image galleries and collections from many hosting sites, with your own rules for folders and file names.**
+
+**This repository is made to be only used by SECourses Patreon members.** Get the SECourses 1-click installers, files and updates from Patreon: `SECourses on Patreon <https://www.patreon.com/c/SECourses>`__
+
+Not a member, or want to use this repository in another way? Ask me through `the About page of furkangozukara.com <https://furkangozukara.com/about/>`__. Original project: `mikf/gallery-dl <https://github.com/mikf/gallery-dl>`__
+
+gallery-dl downloads image galleries and collections from many websites with one command. It keeps an archive of finished files, reads a configuration file, and names the files the way you want.
+
+If you collect pictures for AI training, the tools below crop, clean and caption them.
+
+.. image:: https://img.youtube.com/vi/QTYX0tgA5ho/maxresdefault.jpg
+   :target: https://www.youtube.com/watch?v=QTYX0tgA5ho
+   :width: 420
+   :alt: Auto-Crop Thousands of Training Photos Around the Person: Stable Diffusion DreamBooth & LoRA (2023)
+
+`Auto-Crop Thousands of Training Photos Around the Person: Stable Diffusion DreamBooth & LoRA (2023) <https://www.youtube.com/watch?v=QTYX0tgA5ho>`__
+
+Guides on furkangozukara.com
+------------------------------
+
+- `Image Captioning for LoRA Training: Qwen3-VL vs JoyCaption <https://furkangozukara.com/guides/image-captioning-for-lora-training/>`__: When a trigger word beat captions in our trainings, a CPU-tested free batch captioner, Qwen3-VL vs JoyCaption captions side by side, and Ideogram 4 JSON.
+- `Captioning, Dataset and Image Processing Tools <https://furkangozukara.com/topics/dataset-tools/>`__: Prepare training data and process images: JoyCaption and Qwen VL captioners, caption editor, batch cropping and resizing, similarity sorting, duplicate finder and class image datasets.
+
+Related SECourses apps and posts
+----------------------------------
+
+- `Ultimate Image Processing App: 1-Click Batch Cropping, SAM 3.1 Masking <https://www.patreon.com/posts/120352012>`__: Ultimate Image Processing Premium turns raw photo folders into training-ready datasets with nine tools, from SAM 3.1 cropping to duplicate removal.
+- `Ultimate Image Captioner Pro: Qwen3 VL & JoyCaption JSON Captioning <https://www.patreon.com/posts/162527725>`__: Ultimate Image Captioner Pro writes JSON and text captions with Qwen3 VL 8B Instruct and Joy Caption models for Ideogram 4 JSON prompting and training.
+
+SECourses links
+-----------------
+
+`Patreon <https://www.patreon.com/c/SECourses>`__ | `furkangozukara.com <https://furkangozukara.com/>`__ | `YouTube <https://www.youtube.com/@SECourses>`__ | `Discord <https://discord.com/servers/software-engineering-courses-secourses-772774097734074388>`__ | `Stable Diffusion and generative AI hub <https://github.com/FurkanGozukara/Stable-Diffusion>`__
+
+..
+   SECOURSES:END
+
+----
+
 ==========
 gallery-dl
 ==========
